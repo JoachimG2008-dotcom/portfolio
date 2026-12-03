@@ -22,6 +22,11 @@ form {
     border: #FFFFFF solid 2px;
 }
 
+img {
+    border-radius: 25px ;
+    width: 1280px;
+    height: 720px;
+}
 /* CRÉATION DE SCANLINES (ChatGTP) */
 
 body::after {
@@ -76,6 +81,9 @@ iframe {
   transform: translateY(5px);
 }
 
+.SMW {
+    text-align: center;
+}
 
 .BoiteDuCV {
     border: #746BFF solid 2px;
