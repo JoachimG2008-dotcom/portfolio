@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+
+<html>
+	<head>
+        <title>Contacts - Joachim GONCALVES</title>
+        <meta charset="utf-8"/>
+        <link href="CSS/Contacts.css" rel="stylesheet">
+	</head>
+
+    <body>
+
+        <div id="Menu">  
+            <a href="index.html" class="Boutton_Menu">ACCUEIL</a>
+            <a href="Projets.html" class="Boutton_Menu">PROJETS PERSONNELS</a>
+            <a href="Veille_Technologique.html" class="Boutton_Menu">VEILLE TECHNOLOGIQUE</a>
+            <a href="Contact.html" class="Boutton_Menu_Activé">CONTACTEZ MOI</a>
+        </div>
+        
+        <hr>
+
+        <div class="Présentation">
+            <h1 class="Glow">~ CONTACTEZ MOI ~</h1>
+            <h2 class="Glow">~ Voici différent moyens de ~ <br> me contacter :</h2>
+        </div>
+
+        <br>
+
+        <div class="Conteneur">
+            <div id="Informations">
+                <h1><u>Contacts :</u></h1>
+                <h2>- EMail : joachim.goncalves@ltpdampierre.fr
+                <br>- LinkedIn : <a href="https://www.linkedin.com/in/joachim-goncalves-85a0a3439" target="_blank">Cliquez Ici !</a></h2>
+            </div>
+                
+            <div id="Formulaire">
+                <h2><u>Envoyez moi un Mail :</u></h2>
+                <form action="https://api.web3forms.com/submit" method="POST">
+                    <input type="hidden" name="access_key" value="4c07610e-7e21-4b26-9fc8-5a263f421dd9">
+                    <input type="hidden" name="subject" value="Nouveau message depuis mon portfolio">
+                    <input type="hidden" name="from_name" value="Portfolio - Joachim GONCALVES">
+                    <input type="checkbox" name="botcheck" style="display:none;">
+
+                    <p>
+                        <label for="EMail">Votre Adresse Mail :</label>
+                        <input type="email" id="EMail" name="email" required />
+                    </p>
+                    <p>
+                        <label for="Objet">Objet :</label>
+                        <input type="text" id="Objet" name="objet" required />
+                    </p>
+                    <p>
+                        <label for="Message">Message :</label>
+                        <textarea id="Message" name="message" required></textarea>
+                    </p>
+                    <div class="Centrage">
+                        <button type="submit" class="Bouton_Téléchargement">Envoyer !</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+    </body>
+
+</html>
